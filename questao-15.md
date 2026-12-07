@@ -17,7 +17,7 @@ Sejam $U, V, C$ as contagens em $t$ horas de incidentes só-A, só-B e comuns, P
 
 - $N_A = U + C\sim\text{Poisson}((a+c)t)$, $N_B = V + C\sim\text{Poisson}((b+c)t)$.
 - Incidentes distintos: $U + V + C\sim\text{Poisson}((a+b+c)t)$.
-- $\operatorname{Cov}(N_A,N_B) = \operatorname{Var}C = ct$ (bilinearidade + independência).
+- $\mathrm{Cov}\,(N_A,N_B) = \mathrm{Var}\,C = ct$ (bilinearidade + independência).
 - Variável $X = \alpha U + \beta V + \gamma C$: média $(\alpha a + \beta b + \gamma c)t$, variância $(\alpha^2a + \beta^2b + \gamma^2c)t$.
 
 ## 3. Como montar o problema
@@ -48,7 +48,7 @@ $$
 \begin{pmatrix}N_A\\N_B\end{pmatrix} = M\begin{pmatrix}U\\V\\C\end{pmatrix},\qquad M = \begin{pmatrix}1&0&1\\0&1&1\end{pmatrix}.
 $$
 
-**Passo 3 — matriz de covariância.** Como $U,V,C$ são independentes, $\Sigma_{UVC} = D = t\cdot\operatorname{diag}(a,b,c)$. Então
+**Passo 3 — matriz de covariância.** Como $U,V,C$ são independentes, $\Sigma_{UVC} = D = t\cdot\mathrm{diag}\,(a,b,c)$. Então
 
 $$
 \Sigma_{N} = M\,D\,M^\top.
@@ -72,7 +72,7 @@ Esse é o procedimento geral: **independentes na diagonal, mistura pela matriz $
 
 **(c)** Total $= U + V + 2C$. Média $3t + 2t + 2t = 7t$; variância $3t + 2t + 4t = 9t$. Média $\neq$ variância: não é Poisson.
 
-**(d)** $\operatorname{Cov}(U + C, V + C) = \operatorname{Var}C = t$. Só os incidentes comuns contribuem para as duas contagens.
+**(d)** $\mathrm{Cov}\,(U + C, V + C) = \mathrm{Var}\,C = t$. Só os incidentes comuns contribuem para as duas contagens.
 
 Pela matriz: $MDM^\top = t\begin{pmatrix}3+1 & 1\\ 1 & 2+1\end{pmatrix} = t\begin{pmatrix}4&1\\1&3\end{pmatrix}$. A entrada fora da diagonal é a covariância.
 
@@ -80,7 +80,7 @@ Pela matriz: $MDM^\top = t\begin{pmatrix}3+1 & 1\\ 1 & 2+1\end{pmatrix} = t\begi
 
 - Achar que a taxa de incidentes é $4 + 3 = 7$ (conta o comum duas vezes).
 - Calcular o silêncio conjunto como produto (supõe independência que não existe).
-- Variância de $2C$ como $2\operatorname{Var}C$. É $4\operatorname{Var}C$.
+- Variância de $2C$ como $2\mathrm{Var}\,C$. É $4\mathrm{Var}\,C$.
 
 ---
 
@@ -92,7 +92,7 @@ Por hora, o alarme A toca 3 vezes, o B toca 2 vezes, e ocorrem 4 incidentes dist
 
 (a) Taxas dos três tipos.
 (b) Probabilidade de silêncio total durante uma hora; compare com o produto.
-(c) $\operatorname{Cov}(N_A(t), N_B(t))$.
+(c) $\mathrm{Cov}\,(N_A(t), N_B(t))$.
 
 ### Variação média
 
@@ -115,7 +115,7 @@ $$
 
 (a) Monte e resolva o sistema para as taxas $a, b, c$.
 (b) Monte a matriz $M$ e a matriz $D$, e calcule a matriz de covariância de $(N_A(t), N_B(t))$ como $MDM^\top$.
-(c) Usando a matriz de (b) e o vetor $w = (1,1)$, calcule $\operatorname{Var}(N_A + N_B)$. Confira escrevendo $N_A + N_B$ em $U, V, C$.
+(c) Usando a matriz de (b) e o vetor $w = (1,1)$, calcule $\mathrm{Var}\,(N_A + N_B)$. Confira escrevendo $N_A + N_B$ em $U, V, C$.
 (d) Qual é a probabilidade de o primeiro incidente após o início ser comum? E de os dois primeiros toques ouvidos (contando um toque duplo como um evento) serem ambos do tipo "só A"?
 
 ---
@@ -126,7 +126,7 @@ $$
 
 **(a)** $c = 3 + 2 - 4 = 1$, $a = 2$, $b = 1$.
 **(b)** Silêncio total: $e^{-4}$. Produto: $e^{-3}e^{-2} = e^{-5}$. O silêncio conjunto é mais provável que o produto.
-**(c)** $\operatorname{Cov} = ct = t$.
+**(c)** $\mathrm{Cov}\, = ct = t$.
 
 ### Média
 

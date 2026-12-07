@@ -13,7 +13,7 @@
 - Teorema: se $\mathbb{P}(\xi = 1)<1$, então $q = 1\iff m\le1$.
 - No caso crítico não degenerado, $s=1$ é raiz **dupla** de $f(s) - s$ (pois $f(1) - 1 = 0$ e $f'(1) - 1 = 0$). Fatore $(s-1)^2$.
 - Se $\xi\equiv1$: $f(s) = s$, todo ponto é fixo, a menor raiz é 0, e $q = 0$.
-- No caso crítico, $\operatorname{Var}Z_n = n\sigma^2\to\infty$ (com $Z_0 = 1$): a média fica parada, a dispersão explode.
+- No caso crítico, $\mathrm{Var}\,Z_n = n\sigma^2\to\infty$ (com $Z_0 = 1$): a média fica parada, a dispersão explode.
 
 ## 3. Como montar o problema
 
@@ -84,7 +84,7 @@ Lei: $p_0 = 1/2$, $p_1 = 1/4$, $p_3 = 1/4$, $Z_0 = 1$.
 
 (a) Verifique que é crítico e fatore $f(s) - s$.
 (b) Calcule $q_1$ e $q_2$. A convergência para $q = 1$ parece rápida?
-(c) Calcule $\sigma^2$ e $\operatorname{Var}Z_n$.
+(c) Calcule $\sigma^2$ e $\mathrm{Var}\,Z_n$.
 (d) Mostre que $\mathbb{E}[Z_n\mid Z_n>0] = \dfrac{1}{\mathbb{P}(Z_n>0)}$ e explique por que isso tende a infinito. Interprete junto com (c).
 
 > Pense antes: $\mathbb{E}Z_n = \mathbb{E}[Z_n\mathbf{1}_{\{Z_n>0\}}]$.
@@ -111,6 +111,6 @@ Lei: $p_0 = 1/2$, $p_1 = 1/4$, $p_3 = 1/4$, $Z_0 = 1$.
 
 **(b)** $q_1 = \frac12$. $q_2 = f(1/2) = \frac12 + \frac18 + \frac1{32} = \frac{21}{32}\approx0{,}656$. A convergência é lenta: no caso crítico, $1 - q_n$ decai como $\frac{2}{n\sigma^2}$ (não geometricamente).
 
-**(c)** $\mathbb{E}\xi^2 = \frac14 + 9\cdot\frac14 = \frac52$, $\sigma^2 = \frac52 - 1 = \frac32$. $\operatorname{Var}Z_n = n\sigma^2 = \frac{3n}{2}$.
+**(c)** $\mathbb{E}\xi^2 = \frac14 + 9\cdot\frac14 = \frac52$, $\sigma^2 = \frac52 - 1 = \frac32$. $\mathrm{Var}\,Z_n = n\sigma^2 = \frac{3n}{2}$.
 
 **(d)** $1 = \mathbb{E}Z_n = \mathbb{E}[Z_n\mid Z_n>0]\,\mathbb{P}(Z_n>0)$. Logo $\mathbb{E}[Z_n\mid Z_n>0] = 1/\mathbb{P}(Z_n>0)$. Como $\mathbb{P}(Z_n>0) = 1-q_n\to0$, a média condicional explode. Interpretação: quase todas as trajetórias morrem; as poucas que sobrevivem são enormes, e isso mantém a média em 1 e faz a variância crescer.

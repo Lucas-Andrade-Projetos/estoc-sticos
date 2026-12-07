@@ -18,7 +18,7 @@ $$
 
 - A cota é pequena quando todos os $p_i$ são pequenos.
 - Note: $\sum p_i^2\le(\max p_i)\sum p_i = \lambda\max p_i$.
-- $\mathbb{E}S = \lambda$, mas $\operatorname{Var}S = \sum p_i(1-p_i) = \lambda - \sum p_i^2$. A diferença de variância é exatamente a soma de Le Cam.
+- $\mathbb{E}S = \lambda$, mas $\mathrm{Var}\,S = \sum p_i(1-p_i) = \lambda - \sum p_i^2$. A diferença de variância é exatamente a soma de Le Cam.
 
 ## 3. Como montar o problema
 
@@ -83,7 +83,7 @@ Um lote tem 300 peças com falha $0{,}01$ e 100 peças com falha $0{,}03$. O lot
 (a) Calcule $\lambda$ e a cota de Le Cam. Qual grupo contribui mais para a cota? Por quê, se ele tem menos peças?
 (b) Aproxime a probabilidade de reprovação e dê o intervalo garantido.
 (c) Pode-se garantir que a reprovação ocorre com probabilidade pelo menos $0{,}7$? E pelo menos $0{,}8$?
-(d) Compare $\operatorname{Var}S$ com a variância da Poisson aproximante.
+(d) Compare $\mathrm{Var}\,S$ com a variância da Poisson aproximante.
 
 ---
 
@@ -113,4 +113,4 @@ Um lote tem 300 peças com falha $0{,}01$ e 100 peças com falha $0{,}03$. O lot
 **(a)** $\lambda = 300(0{,}01) + 100(0{,}03) = 3 + 3 = 6$. $\varepsilon = 300(0{,}0001) + 100(0{,}0009) = 0{,}03 + 0{,}09 = 0{,}12$. O grupo 2 contribui $0{,}09$: a cota depende de $p^2$, e $p = 0{,}03$ ao quadrado pesa 9 vezes mais que $0{,}01$ ao quadrado, mais do que compensa ter um terço das peças.
 **(b)** $\mathbb{P}(S\ge4)\approx1 - e^{-6}\left(1 + 6 + 18 + 36\right) = 1 - 61e^{-6}\approx0{,}8488$. Intervalo: $[0{,}7288;\ 0{,}9688]$.
 **(c)** $0{,}7$: sim, garantido ($0{,}7288>0{,}7$). $0{,}8$: não se pode garantir só com Le Cam, pois o extremo inferior é $0{,}7288$.
-**(d)** $\operatorname{Var}S = \lambda - \sum p_i^2 = 6 - 0{,}12 = 5{,}88$, contra $6$ da Poisson. A Poisson superestima a variância exatamente pela soma de Le Cam.
+**(d)** $\mathrm{Var}\,S = \lambda - \sum p_i^2 = 6 - 0{,}12 = 5{,}88$, contra $6$ da Poisson. A Poisson superestima a variância exatamente pela soma de Le Cam.

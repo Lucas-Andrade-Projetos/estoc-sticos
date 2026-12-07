@@ -12,7 +12,7 @@
 ## 2. Teoria necessária
 
 - $N(t) - N(s)\sim\text{Poisson}(\lambda(t-s))$, independente de tudo o que aconteceu em $[0,s]$.
-- $\operatorname{Cov}(N(s),N(t)) = \lambda\min(s,t)$.
+- $\mathrm{Cov}\,(N(s),N(t)) = \lambda\min(s,t)$.
 - Dado $N(t) = n$ e $s<t$: $N(s)\sim\text{Bin}(n, s/t)$.
 - Para mostrar dependência: ache eventos $A$ e $B$ com $\mathbb{P}(A\cap B)\neq\mathbb{P}(A)\mathbb{P}(B)$.
 
@@ -87,7 +87,7 @@ Taxa 6 por hora, tempo em minutos.
 (a) Monte a matriz de covariância do vetor $(N(10), N(30), N(60))$.
 (b) Calcule a correlação entre $N(10)$ e $N(30)$.
 (c) Calcule $\mathbb{E}[N(30)\mid N(10) = k]$ e $\mathbb{E}[N(10)\mid N(30) = n]$. Por que uma é "$k$ + constante" e a outra é "fração de $n$"?
-(d) Usando a matriz de (a), calcule $\operatorname{Var}\big(N(60) - 2N(10)\big)$. (Use $\operatorname{Var}(a^\top X) = a^\top\Sigma a$.)
+(d) Usando a matriz de (a), calcule $\mathrm{Var}\,\big(N(60) - 2N(10)\big)$. (Use $\mathrm{Var}\,(a^\top X) = a^\top\Sigma a$.)
 
 > Pense antes: para (d), $a = (-2, 0, 1)$. Confira o resultado escrevendo $N(60) - 2N(10)$ em incrementos independentes.
 

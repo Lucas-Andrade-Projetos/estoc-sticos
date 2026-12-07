@@ -72,7 +72,7 @@ Classifique a pergunta antes de calcular:
 Taxa 2 por hora.
 
 (a) Calcule $\mathbb{P}(T_2\le1)$ pela dualidade.
-(b) Calcule $\operatorname{Var}T_3$.
+(b) Calcule $\mathrm{Var}\,T_3$.
 (c) Calcule $\mathbb{P}(1<T_3\le2)$.
 
 > Pense antes: $\{1<T_3\le2\} = \{T_3>1\}\setminus\{T_3>2\}$.
@@ -99,7 +99,7 @@ Taxa 2 por hora.
 ### Média
 
 **(a)** $\mathbb{P}(T_2\le1) = \mathbb{P}(N(1)\ge2) = 1 - e^{-2}(1+2) = 1 - 3e^{-2}\approx0{,}594$.
-**(b)** $\operatorname{Var}T_3 = 3/\lambda^2 = 3/4$.
+**(b)** $\mathrm{Var}\,T_3 = 3/\lambda^2 = 3/4$.
 **(c)** $\mathbb{P}(T_3>1) = 5e^{-2}$. $\mathbb{P}(T_3>2) = \mathbb{P}(N(2)\le2) = e^{-4}(1+4+8) = 13e^{-4}$. Diferença: $5e^{-2} - 13e^{-4}\approx0{,}6767 - 0{,}2381 = 0{,}4386$.
 
 ### Difícil

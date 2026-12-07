@@ -62,10 +62,10 @@ $$
 
 Classificação: $m<1$ subcrítico, $m=1$ crítico, $m>1$ supercrítico.
 
-Variância (com $Z_0 = 1$), pela lei da variância total $\operatorname{Var}Z_{n+1} = m^2\operatorname{Var}Z_n + \sigma^2\,\mathbb{E}Z_n$:
+Variância (com $Z_0 = 1$), pela lei da variância total $\mathrm{Var}\,Z_{n+1} = m^2\mathrm{Var}\,Z_n + \sigma^2\,\mathbb{E}Z_n$:
 
 $$
-\operatorname{Var}Z_n =
+\mathrm{Var}\,Z_n =
 \begin{cases}
 \sigma^2 m^{n-1}\dfrac{m^n-1}{m-1}, & m\neq 1,\\[2mm]
 n\sigma^2, & m=1.
@@ -99,7 +99,7 @@ Com $Z_0 = z$, multiplique por $z$ (as $z$ linhagens são independentes).
 
 ### B.1 Distribuição de Poisson
 
-$Y \sim \text{Poisson}(\lambda)$: $\mathbb{P}(Y = k) = e^{-\lambda}\lambda^k/k!$, $\mathbb{E}Y = \operatorname{Var}Y = \lambda$, geradora $e^{\lambda(s-1)}$.
+$Y \sim \text{Poisson}(\lambda)$: $\mathbb{P}(Y = k) = e^{-\lambda}\lambda^k/k!$, $\mathbb{E}Y = \mathrm{Var}\,Y = \lambda$, geradora $e^{\lambda(s-1)}$.
 
 Soma de Poissons independentes é Poisson com a soma dos parâmetros.
 
@@ -131,7 +131,7 @@ Fatos que mais caem:
 - **Perda de memória**: $\mathbb{P}(\tau > s + t\mid \tau > s) = \mathbb{P}(\tau > t)$.
 - **Dualidade contagem–tempo**: $\{T_k > t\} = \{N(t) \le k-1\}$, logo $\mathbb{P}(T_k>t) = \sum_{j=0}^{k-1} e^{-\lambda t}(\lambda t)^j/j!$.
 - **Incrementos vs. acumulados**: $N(10)$ e $N(30)-N(10)$ são independentes; $N(10)$ e $N(30)$ **não** são. Para eventos sobre valores acumulados, reescreva em incrementos.
-- $\operatorname{Cov}(N(s), N(t)) = \lambda\min(s,t)$.
+- $\mathrm{Cov}\,(N(s), N(t)) = \lambda\min(s,t)$.
 - Dado $N(t) = n$, os $n$ instantes são uniformes em $[0,t]$; e $N(s)\mid N(t)=n \sim \text{Bin}(n, s/t)$ para $s<t$.
 
 ### B.4 Poisson composto
@@ -139,10 +139,10 @@ Fatos que mais caem:
 $S(t) = \sum_{i=1}^{N(t)} Y_i$, com $Y_i$ i.i.d. independentes de $N$:
 
 $$
-\mathbb{E}S(t) = \lambda t\,\mathbb{E}Y, \qquad \operatorname{Var}S(t) = \lambda t\,\mathbb{E}[Y^2], \qquad \mathbb{E}[s^{S(t)}] = e^{\lambda t (g_Y(s) - 1)}.
+\mathbb{E}S(t) = \lambda t\,\mathbb{E}Y, \qquad \mathrm{Var}\,S(t) = \lambda t\,\mathbb{E}[Y^2], \qquad \mathbb{E}[s^{S(t)}] = e^{\lambda t (g_Y(s) - 1)}.
 $$
 
-Atenção: a variância usa $\mathbb{E}[Y^2]$, **não** $\operatorname{Var}Y$.
+Atenção: a variância usa $\mathbb{E}[Y^2]$, **não** $\mathrm{Var}\,Y$.
 
 ### B.5 Afinamento (thinning)
 

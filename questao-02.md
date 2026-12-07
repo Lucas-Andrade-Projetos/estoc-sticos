@@ -13,7 +13,7 @@
 - Linearidade da esperança: $\mathbb{E}\left[\sum_{i=1}^{k}\xi_i\right] = k\,m$ para $k$ fixo.
 - Esperança condicional: $\mathbb{E}[X\mid Y]$ é a função $g(Y)$, onde $g(k) = \mathbb{E}[X\mid Y=k]$.
 - Esperança total (torre): $\mathbb{E}X = \mathbb{E}[\mathbb{E}[X\mid Y]]$.
-- Variância total: $\operatorname{Var}X = \mathbb{E}[\operatorname{Var}(X\mid Y)] + \operatorname{Var}(\mathbb{E}[X\mid Y])$.
+- Variância total: $\mathrm{Var}\,X = \mathbb{E}[\mathrm{Var}\,(X\mid Y)] + \mathrm{Var}\,(\mathbb{E}[X\mid Y])$.
 
 ## 3. Como montar o problema
 
@@ -76,10 +76,10 @@ Cada indivíduo tem 0, 1 ou 2 filhos com probabilidades $p$, $1/2$, $1/2 - p$, c
 
 Volte à lei da questão original (0, 1, 2 com 1/2, 1/3, 1/6), com $Z_0 = 6$.
 
-(a) Calcule $\sigma^2 = \operatorname{Var}\xi$.
-(b) Mostre, condicionando em $Z_n$, que $\operatorname{Var}Z_{n+1} = m^2\operatorname{Var}Z_n + \sigma^2\,\mathbb{E}Z_n$.
-(c) Calcule $\operatorname{Var}Z_1$ e $\operatorname{Var}Z_2$ pela recursão.
-(d) Confira $\operatorname{Var}Z_2$ pela fórmula fechada do formulário.
+(a) Calcule $\sigma^2 = \mathrm{Var}\,\xi$.
+(b) Mostre, condicionando em $Z_n$, que $\mathrm{Var}\,Z_{n+1} = m^2\mathrm{Var}\,Z_n + \sigma^2\,\mathbb{E}Z_n$.
+(c) Calcule $\mathrm{Var}\,Z_1$ e $\mathrm{Var}\,Z_2$ pela recursão.
+(d) Confira $\mathrm{Var}\,Z_2$ pela fórmula fechada do formulário.
 
 > Pense antes: dado $Z_n = k$, $Z_{n+1}$ é soma de $k$ independentes. Qual é sua variância condicional?
 
@@ -106,14 +106,14 @@ Subcrítico: $p > 1/4$. Crítico: $p = 1/4$. Supercrítico: $p < 1/4$.
 
 **(a)** $\mathbb{E}\xi^2 = 1\cdot\frac13 + 4\cdot\frac16 = 1$, $\sigma^2 = 1 - \frac49 = \frac59$.
 
-**(b)** Dado $Z_n = k$: $\mathbb{E}[Z_{n+1}\mid Z_n = k] = km$ e $\operatorname{Var}(Z_{n+1}\mid Z_n = k) = k\sigma^2$ (variância de soma de independentes). Logo $\mathbb{E}[Z_{n+1}\mid Z_n] = mZ_n$ e $\operatorname{Var}(Z_{n+1}\mid Z_n) = \sigma^2 Z_n$. Pela variância total:
+**(b)** Dado $Z_n = k$: $\mathbb{E}[Z_{n+1}\mid Z_n = k] = km$ e $\mathrm{Var}\,(Z_{n+1}\mid Z_n = k) = k\sigma^2$ (variância de soma de independentes). Logo $\mathbb{E}[Z_{n+1}\mid Z_n] = mZ_n$ e $\mathrm{Var}\,(Z_{n+1}\mid Z_n) = \sigma^2 Z_n$. Pela variância total:
 
 $$
-\operatorname{Var}Z_{n+1} = \mathbb{E}[\sigma^2 Z_n] + \operatorname{Var}(mZ_n) = \sigma^2\,\mathbb{E}Z_n + m^2\operatorname{Var}Z_n.
+\mathrm{Var}\,Z_{n+1} = \mathbb{E}[\sigma^2 Z_n] + \mathrm{Var}\,(mZ_n) = \sigma^2\,\mathbb{E}Z_n + m^2\mathrm{Var}\,Z_n.
 $$
 
-**(c)** $\operatorname{Var}Z_0 = 0$, $\mathbb{E}Z_0 = 6$:
-$\operatorname{Var}Z_1 = \frac49\cdot 0 + \frac59\cdot 6 = \frac{10}{3}$.
-$\operatorname{Var}Z_2 = \frac49\cdot\frac{10}{3} + \frac59\cdot 4 = \frac{40}{27} + \frac{60}{27} = \frac{100}{27}$.
+**(c)** $\mathrm{Var}\,Z_0 = 0$, $\mathbb{E}Z_0 = 6$:
+$\mathrm{Var}\,Z_1 = \frac49\cdot 0 + \frac59\cdot 6 = \frac{10}{3}$.
+$\mathrm{Var}\,Z_2 = \frac49\cdot\frac{10}{3} + \frac59\cdot 4 = \frac{40}{27} + \frac{60}{27} = \frac{100}{27}$.
 
-**(d)** Com $Z_0 = 1$: $\operatorname{Var}Z_2 = \sigma^2 m\frac{m^2-1}{m-1} = \sigma^2 m(m+1) = \frac59\cdot\frac23\cdot\frac53 = \frac{50}{81}$. Com 6 linhagens independentes: $6\cdot\frac{50}{81} = \frac{300}{81} = \frac{100}{27}$. Coincide.
+**(d)** Com $Z_0 = 1$: $\mathrm{Var}\,Z_2 = \sigma^2 m\frac{m^2-1}{m-1} = \sigma^2 m(m+1) = \frac59\cdot\frac23\cdot\frac53 = \frac{50}{81}$. Com 6 linhagens independentes: $6\cdot\frac{50}{81} = \frac{300}{81} = \frac{100}{27}$. Coincide.

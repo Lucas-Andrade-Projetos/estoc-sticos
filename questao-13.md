@@ -107,6 +107,6 @@ Taxa 9 por minuto.
 ### Difícil
 
 **(a)** No filtro B, nenhuma conservada no primeiro minuto $\iff$ chegaram no máximo 2 mensagens. $\mathbb{P}(N(1)\le2) = e^{-9}(1 + 9 + 40{,}5) = 50{,}5e^{-9}\approx0{,}0062$. Um Poisson(3) daria $e^{-3}\approx0{,}0498$, cerca de oito vezes mais.
-**(b)** A: $\operatorname{Var}\text{Exp}(3) = 1/9$. B: $\operatorname{Var}\text{Gama}(3,9) = 3/81 = 1/27$. B é mais regular.
+**(b)** A: $\mathrm{Var}\,\text{Exp}(3) = 1/9$. B: $\mathrm{Var}\,\text{Gama}(3,9) = 3/81 = 1/27$. B é mais regular.
 **(c)** Cada mensagem original é conservada no fim com probabilidade $\frac13\cdot\frac12 = \frac16$, independentemente: Poisson$(9/6) = $ Poisson$(1{,}5)$.
 **(d)** A decisão de C sobre uma mensagem depende da decisão sobre a mensagem anterior: as decisões não são independentes entre si, que é exatamente a hipótese do teorema.

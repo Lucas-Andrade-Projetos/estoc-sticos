@@ -14,10 +14,10 @@
 $S(t) = \sum_{i=1}^{M(t)}Y_i$, $M(t)\sim\text{Poisson}(\lambda t)$, $Y_i$ i.i.d. independentes de $M$.
 
 $$
-\mathbb{E}S(t) = \lambda t\,\mathbb{E}Y,\qquad\operatorname{Var}S(t) = \lambda t\,\mathbb{E}[Y^2],\qquad\mathbb{E}[s^{S(t)}] = e^{\lambda t(g_Y(s) - 1)}.
+\mathbb{E}S(t) = \lambda t\,\mathbb{E}Y,\qquad\mathrm{Var}\,S(t) = \lambda t\,\mathbb{E}[Y^2],\qquad\mathbb{E}[s^{S(t)}] = e^{\lambda t(g_Y(s) - 1)}.
 $$
 
-Por que a variância usa $\mathbb{E}Y^2$: pela variância total, $\operatorname{Var}S = \mathbb{E}[M]\operatorname{Var}Y + \operatorname{Var}(M)(\mathbb{E}Y)^2 = \lambda t(\operatorname{Var}Y + (\mathbb{E}Y)^2) = \lambda t\,\mathbb{E}Y^2$.
+Por que a variância usa $\mathbb{E}Y^2$: pela variância total, $\mathrm{Var}\,S = \mathbb{E}[M]\mathrm{Var}\,Y + \mathrm{Var}\,(M)(\mathbb{E}Y)^2 = \lambda t(\mathrm{Var}\,Y + (\mathbb{E}Y)^2) = \lambda t\,\mathbb{E}Y^2$.
 
 **Decomposição** (quando $Y$ assume poucos valores): pelo afinamento, as entregas de tamanho $y$ formam Poisson($\lambda\,\mathbb{P}(Y=y)$), independentes entre si. Aqui: $S(t) = N_1(t) + 3N_3(t)$, $N_1\sim\text{Poisson}(3t)$, $N_3\sim\text{Poisson}(t)$, independentes.
 
@@ -43,7 +43,7 @@ Atenção às **ordens**: se a composição tem tamanhos distintos (ex. $1+3$), 
 
 ## 5. Resolução comentada da questão original
 
-**(a)** $S(t) = \sum_{i=1}^{M(t)}Y_i$. $\mathbb{E}Y = \frac34 + \frac34 = \frac32$, $\mathbb{E}Y^2 = \frac34 + \frac94 = 3$. $\mathbb{E}S(t) = 4t\cdot\frac32 = 6t$, $\operatorname{Var}S(t) = 4t\cdot3 = 12t$.
+**(a)** $S(t) = \sum_{i=1}^{M(t)}Y_i$. $\mathbb{E}Y = \frac34 + \frac34 = \frac32$, $\mathbb{E}Y^2 = \frac34 + \frac94 = 3$. $\mathbb{E}S(t) = 4t\cdot\frac32 = 6t$, $\mathrm{Var}\,S(t) = 4t\cdot3 = 12t$.
 
 **(b)** Dois volumes só com duas entregas de 1 volume (não há entrega de 2). $M(1/2)\sim\text{Poisson}(2)$: $e^{-2}\frac{4}{2}\left(\frac34\right)^2 = \frac{9}{8}e^{-2}$.
 
@@ -51,7 +51,7 @@ Atenção às **ordens**: se a composição tem tamanhos distintos (ex. $1+3$), 
 
 ## 6. Armadilhas
 
-- $\operatorname{Var}S = \lambda t\operatorname{Var}Y$. Errado: é $\mathbb{E}Y^2$.
+- $\mathrm{Var}\,S = \lambda t\mathrm{Var}\,Y$. Errado: é $\mathbb{E}Y^2$.
 - Esquecer o fator de ordens em composições com tamanhos distintos.
 - Tratar "dois volumes" como "duas entregas".
 
@@ -82,7 +82,7 @@ Modelo da questão original.
 (a) Escreva a geradora $\mathbb{E}[s^{S(t)}]$.
 (b) Usando $s = -1$, calcule $\mathbb{P}(S(t)\text{ par})$.
 (c) Explique o resultado de (b) sem geradora, pensando na paridade dos tamanhos.
-(d) Use a decomposição $S = N_1 + 3N_3$ para recalcular $\operatorname{Var}S(t)$ e $\operatorname{Cov}(S(t), M(t))$.
+(d) Use a decomposição $S = N_1 + 3N_3$ para recalcular $\mathrm{Var}\,S(t)$ e $\mathrm{Cov}\,(S(t), M(t))$.
 
 > Pense antes: $\mathbb{E}[(-1)^S] = \mathbb{P}(S\text{ par}) - \mathbb{P}(S\text{ ímpar})$.
 
@@ -127,5 +127,5 @@ $e^{-3/2}\frac{(3/2)^4}{24}\cdot e^{-1/2} + e^{-3/2}\frac32\cdot e^{-1/2}\frac12
 **(a)** $g_Y(s) = \frac34s + \frac14s^3$. $\mathbb{E}[s^{S(t)}] = \exp\left(4t\left(\frac34s + \frac14s^3 - 1\right)\right)$.
 **(b)** $g_Y(-1) = -\frac34 - \frac14 = -1$. $\mathbb{E}[(-1)^S] = e^{4t(-2)} = e^{-8t}$. Como $\mathbb{P}(\text{par}) + \mathbb{P}(\text{ímpar}) = 1$: $\mathbb{P}(S\text{ par}) = \frac{1 + e^{-8t}}{2}$.
 **(c)** Todo tamanho (1 ou 3) é ímpar, então $S$ é par $\iff$ $M$ é par. Para $M\sim\text{Poisson}(4t)$, $\mathbb{P}(M\text{ par}) = \frac{1 + e^{-8t}}{2}$.
-**(d)** $\operatorname{Var}S = \operatorname{Var}N_1 + 9\operatorname{Var}N_3 = 3t + 9t = 12t$.
-$M = N_1 + N_3$. $\operatorname{Cov}(S, M) = \operatorname{Cov}(N_1 + 3N_3,\ N_1+N_3) = \operatorname{Var}N_1 + 3\operatorname{Var}N_3 = 3t + 3t = 6t$. (Confere com a fórmula geral $\lambda t\,\mathbb{E}Y = 6t$.)
+**(d)** $\mathrm{Var}\,S = \mathrm{Var}\,N_1 + 9\mathrm{Var}\,N_3 = 3t + 9t = 12t$.
+$M = N_1 + N_3$. $\mathrm{Cov}\,(S, M) = \mathrm{Cov}\,(N_1 + 3N_3,\ N_1+N_3) = \mathrm{Var}\,N_1 + 3\mathrm{Var}\,N_3 = 3t + 3t = 6t$. (Confere com a fórmula geral $\lambda t\,\mathbb{E}Y = 6t$.)
